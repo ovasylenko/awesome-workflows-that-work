@@ -11,11 +11,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 156791,
-      "pushedAt": "2026-11-23T10:14:33Z",
+      "stars": 157609,
+      "pushedAt": "2026-11-30T15:02:35Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -32,7 +32,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 16,
@@ -53,7 +53,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 5,
@@ -74,11 +74,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 156791,
-      "pushedAt": "2026-11-23T10:14:33Z",
+      "stars": 157609,
+      "pushedAt": "2026-11-30T15:02:35Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -95,11 +95,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 156791,
-      "pushedAt": "2026-11-23T10:14:33Z",
+      "stars": 157609,
+      "pushedAt": "2026-11-30T15:02:35Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -116,11 +116,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -137,11 +137,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -158,11 +158,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 156791,
-      "pushedAt": "2026-11-23T10:14:33Z",
+      "stars": 157609,
+      "pushedAt": "2026-11-30T15:02:35Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -179,11 +179,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 10,
-      "pushedAt": "2026-11-20T16:32:58Z",
+      "pushedAt": "2026-11-25T12:00:50Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -200,11 +200,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 10,
-      "pushedAt": "2026-11-20T16:32:58Z",
+      "pushedAt": "2026-11-25T12:00:50Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -221,11 +221,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 5678,
-      "pushedAt": "2026-11-23T15:59:39Z",
+      "stars": 5746,
+      "pushedAt": "2026-11-30T16:50:21Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -242,11 +242,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 5678,
-      "pushedAt": "2026-11-23T15:59:39Z",
+      "stars": 5746,
+      "pushedAt": "2026-11-30T16:50:21Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -263,11 +263,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 22324,
-      "pushedAt": "2026-11-23T04:28:46Z",
+      "stars": 22451,
+      "pushedAt": "2026-11-30T15:14:09Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -284,7 +284,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 1,
@@ -305,7 +305,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 0,
@@ -326,7 +326,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 23,
@@ -347,11 +347,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -368,11 +368,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -389,11 +389,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -410,11 +410,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -431,7 +431,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 0,
@@ -452,7 +452,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 0,
@@ -473,11 +473,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 30839,
-      "pushedAt": "2026-11-23T15:35:01Z",
+      "stars": 30949,
+      "pushedAt": "2026-11-30T07:32:26Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -494,7 +494,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 0,
@@ -515,11 +515,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -536,10 +536,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 22332,
+      "stars": 22380,
       "pushedAt": "2026-02-02T01:46:21Z",
       "archived": false,
       "defaultBranch": "main"
@@ -557,10 +557,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 22332,
+      "stars": 22380,
       "pushedAt": "2026-02-02T01:46:21Z",
       "archived": false,
       "defaultBranch": "main"
@@ -578,7 +578,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 0,
@@ -599,7 +599,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 0,
@@ -620,10 +620,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 28136,
+      "stars": 28225,
       "pushedAt": "2026-09-15T22:14:59Z",
       "archived": false,
       "defaultBranch": "main"
@@ -641,10 +641,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 28136,
+      "stars": 28225,
       "pushedAt": "2026-09-15T22:14:59Z",
       "archived": false,
       "defaultBranch": "main"
@@ -662,10 +662,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -683,10 +683,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -704,10 +704,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -725,10 +725,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -746,10 +746,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -767,10 +767,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -788,10 +788,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -809,10 +809,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -830,10 +830,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -851,10 +851,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -872,10 +872,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -893,10 +893,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -914,10 +914,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -935,10 +935,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -956,10 +956,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -977,10 +977,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -998,10 +998,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1019,10 +1019,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1040,10 +1040,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1061,10 +1061,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1082,10 +1082,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1103,7 +1103,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 23,
@@ -1124,10 +1124,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1145,10 +1145,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 710,
+      "stars": 711,
       "pushedAt": "2026-11-03T07:30:09Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1166,10 +1166,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1187,10 +1187,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1208,10 +1208,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1229,10 +1229,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1250,10 +1250,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1271,10 +1271,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1292,10 +1292,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1313,10 +1313,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1334,10 +1334,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1355,10 +1355,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1376,10 +1376,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1397,10 +1397,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1418,10 +1418,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1439,10 +1439,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1460,10 +1460,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1481,10 +1481,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1502,10 +1502,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1523,10 +1523,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1544,10 +1544,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1565,10 +1565,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1586,10 +1586,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1607,10 +1607,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1628,10 +1628,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1649,10 +1649,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1670,10 +1670,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1691,10 +1691,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1712,7 +1712,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 4,
@@ -1733,7 +1733,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 13,
@@ -1754,7 +1754,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 13,
@@ -1775,11 +1775,11 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 11823,
-      "pushedAt": "2026-11-23T08:01:42Z",
+      "stars": 11854,
+      "pushedAt": "2026-11-30T08:01:59Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -1796,10 +1796,10 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3253,
+      "stars": 3266,
       "pushedAt": "2026-09-11T03:57:03Z",
       "archived": false,
       "defaultBranch": "main"
@@ -1816,11 +1816,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 25687,
-      "pushedAt": "2026-11-23T15:43:53Z",
+      "stars": 25803,
+      "pushedAt": "2026-11-30T16:49:35Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -1836,11 +1836,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 10559,
-      "pushedAt": "2026-11-23T15:04:29Z",
+      "pushedAt": "2026-11-30T14:36:31Z",
       "archived": false,
       "defaultBranch": "develop"
     }
@@ -1856,11 +1856,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4641,
-      "pushedAt": "2026-11-16T00:36:53Z",
+      "stars": 4645,
+      "pushedAt": "2026-11-28T00:31:25Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -1876,7 +1876,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 39,
@@ -1896,10 +1896,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 2435,
+      "stars": 2437,
       "pushedAt": "2026-10-25T01:33:11Z",
       "archived": false,
       "defaultBranch": "master"
@@ -1916,11 +1916,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 615,
-      "pushedAt": "2026-11-23T10:38:23Z",
+      "stars": 618,
+      "pushedAt": "2026-11-29T20:41:32Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -1936,11 +1936,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 47626,
-      "pushedAt": "2026-11-23T15:54:58Z",
+      "stars": 47762,
+      "pushedAt": "2026-11-30T16:13:24Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -1956,11 +1956,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 17110,
-      "pushedAt": "2026-11-23T14:29:15Z",
+      "stars": 17129,
+      "pushedAt": "2026-11-30T16:47:37Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -1976,7 +1976,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 422,
@@ -1996,11 +1996,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 188156,
-      "pushedAt": "2026-11-23T15:57:54Z",
+      "stars": 188230,
+      "pushedAt": "2026-11-30T16:39:02Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2016,11 +2016,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 88,
-      "pushedAt": "2026-11-16T17:55:01Z",
+      "pushedAt": "2026-11-25T03:12:44Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2036,10 +2036,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 22361,
+      "stars": 22360,
       "pushedAt": "2026-01-31T05:05:45Z",
       "archived": false,
       "defaultBranch": "main"
@@ -2056,11 +2056,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 178,
-      "pushedAt": "2026-11-19T18:25:30Z",
+      "pushedAt": "2026-11-26T22:21:14Z",
       "archived": false,
       "defaultBranch": "dev"
     }
@@ -2076,11 +2076,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 1065,
-      "pushedAt": "2026-11-23T15:53:32Z",
+      "pushedAt": "2026-11-30T14:48:55Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2096,11 +2096,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 14424,
-      "pushedAt": "2026-11-23T14:21:00Z",
+      "stars": 14434,
+      "pushedAt": "2026-11-30T15:37:52Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2116,11 +2116,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 988,
-      "pushedAt": "2026-11-23T15:16:23Z",
+      "stars": 987,
+      "pushedAt": "2026-11-30T14:06:34Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2136,11 +2136,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 9571,
-      "pushedAt": "2026-11-23T15:38:53Z",
+      "stars": 9578,
+      "pushedAt": "2026-11-30T16:54:26Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2156,7 +2156,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 40,
@@ -2176,11 +2176,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4847,
-      "pushedAt": "2026-11-23T13:23:48Z",
+      "stars": 4845,
+      "pushedAt": "2026-11-30T13:40:36Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2196,7 +2196,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 2321,
@@ -2216,7 +2216,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 65,
@@ -2236,11 +2236,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 240,
-      "pushedAt": "2026-11-20T09:54:21Z",
+      "pushedAt": "2026-11-24T12:36:56Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2256,11 +2256,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 32497,
-      "pushedAt": "2026-11-23T10:24:21Z",
+      "stars": 32527,
+      "pushedAt": "2026-11-30T16:50:01Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2276,10 +2276,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 288,
+      "stars": 287,
       "pushedAt": "2026-11-03T16:57:43Z",
       "archived": false,
       "defaultBranch": "master"
@@ -2296,11 +2296,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 508,
-      "pushedAt": "2026-11-19T16:06:32Z",
+      "stars": 500,
+      "pushedAt": "2026-11-30T16:52:20Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2316,7 +2316,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 1176,
@@ -2336,7 +2336,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 869,
@@ -2356,11 +2356,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 61200,
-      "pushedAt": "2026-11-23T14:20:35Z",
+      "stars": 61386,
+      "pushedAt": "2026-11-30T14:37:10Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2376,11 +2376,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1083,
-      "pushedAt": "2026-11-23T15:52:23Z",
+      "stars": 1084,
+      "pushedAt": "2026-11-24T18:11:33Z",
       "archived": false,
       "defaultBranch": "develop"
     }
@@ -2396,11 +2396,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 384,
-      "pushedAt": "2026-11-23T15:02:04Z",
+      "stars": 383,
+      "pushedAt": "2026-11-26T14:50:33Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2416,7 +2416,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 61,
@@ -2436,11 +2436,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 16463,
-      "pushedAt": "2026-11-22T21:17:01Z",
+      "stars": 16498,
+      "pushedAt": "2026-11-30T16:21:51Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2456,11 +2456,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4650,
-      "pushedAt": "2026-11-23T15:57:43Z",
+      "stars": 4724,
+      "pushedAt": "2026-11-30T16:47:34Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2476,11 +2476,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 26215,
-      "pushedAt": "2026-11-19T15:21:20Z",
+      "stars": 26229,
+      "pushedAt": "2026-11-30T16:14:10Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2496,11 +2496,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1451,
-      "pushedAt": "2026-11-20T22:31:06Z",
+      "stars": 1456,
+      "pushedAt": "2026-11-30T16:55:15Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2516,11 +2516,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1125,
-      "pushedAt": "2026-10-30T14:01:47Z",
+      "stars": 1129,
+      "pushedAt": "2026-11-29T14:45:38Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2536,7 +2536,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 162,
@@ -2556,7 +2556,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 1332,
@@ -2576,11 +2576,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 14565,
-      "pushedAt": "2026-11-23T09:27:26Z",
+      "stars": 14575,
+      "pushedAt": "2026-11-30T08:24:44Z",
       "archived": false,
       "defaultBranch": "dev"
     }
@@ -2596,11 +2596,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1743,
-      "pushedAt": "2026-11-21T02:43:59Z",
+      "stars": 1745,
+      "pushedAt": "2026-11-24T20:38:21Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2616,11 +2616,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1297,
-      "pushedAt": "2026-11-23T11:34:24Z",
+      "stars": 1301,
+      "pushedAt": "2026-11-30T07:11:56Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2636,11 +2636,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 7940,
-      "pushedAt": "2026-11-23T15:51:21Z",
+      "stars": 7948,
+      "pushedAt": "2026-11-27T14:16:23Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2656,10 +2656,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 426,
+      "stars": 427,
       "pushedAt": "2026-08-28T22:20:39Z",
       "archived": false,
       "defaultBranch": "main"
@@ -2676,7 +2676,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 287,
@@ -2696,11 +2696,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 9671,
-      "pushedAt": "2026-11-19T09:48:23Z",
+      "stars": 9690,
+      "pushedAt": "2026-11-26T21:17:04Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2716,11 +2716,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 7803,
-      "pushedAt": "2026-11-23T09:44:37Z",
+      "stars": 7804,
+      "pushedAt": "2026-11-30T14:44:32Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2736,11 +2736,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1901,
-      "pushedAt": "2026-11-23T15:59:30Z",
+      "stars": 1905,
+      "pushedAt": "2026-11-30T05:09:46Z",
       "archived": false,
       "defaultBranch": "dev"
     }
@@ -2756,7 +2756,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 643,
@@ -2776,11 +2776,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 27083,
-      "pushedAt": "2026-11-23T15:41:56Z",
+      "stars": 27136,
+      "pushedAt": "2026-11-30T14:45:01Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2796,11 +2796,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 50611,
-      "pushedAt": "2026-11-22T17:52:02Z",
+      "stars": 50674,
+      "pushedAt": "2026-11-29T19:30:03Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2816,11 +2816,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 419,
-      "pushedAt": "2026-11-22T22:00:43Z",
+      "pushedAt": "2026-11-26T16:02:50Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -2836,11 +2836,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 6070,
-      "pushedAt": "2026-11-23T15:27:25Z",
+      "stars": 6089,
+      "pushedAt": "2026-11-30T16:29:02Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2856,7 +2856,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 663,
@@ -2876,7 +2876,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 1740,
@@ -2896,11 +2896,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 30322,
-      "pushedAt": "2026-11-23T15:55:24Z",
+      "stars": 30402,
+      "pushedAt": "2026-11-30T16:44:17Z",
       "archived": false,
       "defaultBranch": "develop"
     }
@@ -2916,10 +2916,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1774,
+      "stars": 1776,
       "pushedAt": "2026-01-10T19:13:05Z",
       "archived": false,
       "defaultBranch": "master"
@@ -2936,11 +2936,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 322,
-      "pushedAt": "2026-11-23T14:56:16Z",
+      "stars": 324,
+      "pushedAt": "2026-11-30T16:24:54Z",
       "archived": false,
       "defaultBranch": "develop"
     }
@@ -2956,7 +2956,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 10,
@@ -2976,11 +2976,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4269,
-      "pushedAt": "2026-11-23T11:02:53Z",
+      "stars": 4274,
+      "pushedAt": "2026-11-30T16:55:49Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -2996,11 +2996,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 149956,
-      "pushedAt": "2026-11-23T08:20:50Z",
+      "stars": 150189,
+      "pushedAt": "2026-11-30T08:21:22Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3016,11 +3016,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 45309,
-      "pushedAt": "2026-11-22T00:32:52Z",
+      "stars": 45620,
+      "pushedAt": "2026-11-30T15:52:14Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3036,11 +3036,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 4155,
-      "pushedAt": "2026-11-21T15:10:14Z",
+      "pushedAt": "2026-11-28T13:36:48Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3056,10 +3056,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3892,
+      "stars": 3894,
       "pushedAt": "2026-11-20T02:55:22Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3076,11 +3076,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 52987,
-      "pushedAt": "2026-11-20T00:46:38Z",
+      "stars": 53084,
+      "pushedAt": "2026-11-26T17:46:19Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3096,11 +3096,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 18794,
-      "pushedAt": "2026-11-23T02:22:07Z",
+      "stars": 18799,
+      "pushedAt": "2026-11-29T04:02:48Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3116,10 +3116,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 142,
+      "stars": 143,
       "pushedAt": "2025-12-15T00:13:27Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3136,7 +3136,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 2,
@@ -3156,7 +3156,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 160,
@@ -3176,10 +3176,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 7812,
+      "stars": 7813,
       "pushedAt": "2026-10-21T19:15:39Z",
       "archived": false,
       "defaultBranch": "develop"
@@ -3196,7 +3196,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 3,
@@ -3216,10 +3216,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 10357,
+      "stars": 10370,
       "pushedAt": "2026-11-19T20:41:39Z",
       "archived": false,
       "defaultBranch": "master"
@@ -3236,11 +3236,31 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 71431,
+      "stars": 71531,
       "pushedAt": "2026-01-21T10:12:33Z",
+      "archived": false,
+      "defaultBranch": "main"
+    }
+  },
+  {
+    "id": "microsoft-agent-framework",
+    "name": "Microsoft Agent Framework",
+    "url": "https://github.com/microsoft/agent-framework",
+    "description": "Framework for building, orchestrating and deploying AI agents",
+    "repository": "microsoft/agent-framework",
+    "kind": "project",
+    "sources": [
+      "agent-orchestration"
+    ],
+    "health": {
+      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "status": "working",
+      "reasons": [],
+      "stars": 3,
+      "pushedAt": "2026-11-30T16:52:55Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3256,11 +3276,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 311,
-      "pushedAt": "2026-11-16T16:16:18Z",
+      "stars": 310,
+      "pushedAt": "2026-11-30T14:08:23Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3276,11 +3296,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 211908,
-      "pushedAt": "2026-11-23T15:58:58Z",
+      "stars": 212592,
+      "pushedAt": "2026-11-30T16:55:37Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3296,11 +3316,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 91,
-      "pushedAt": "2026-11-16T23:08:09Z",
+      "pushedAt": "2026-11-23T23:06:10Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3316,11 +3336,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 2184,
-      "pushedAt": "2026-11-23T13:56:55Z",
+      "stars": 2186,
+      "pushedAt": "2026-11-30T16:34:34Z",
       "archived": false,
       "defaultBranch": "4.x"
     }
@@ -3336,11 +3356,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3530,
-      "pushedAt": "2026-11-23T11:26:05Z",
+      "stars": 3537,
+      "pushedAt": "2026-11-30T16:53:37Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3356,10 +3376,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 240,
+      "stars": 239,
       "pushedAt": "2026-10-25T21:01:53Z",
       "archived": false,
       "defaultBranch": "master"
@@ -3376,11 +3396,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 23871,
-      "pushedAt": "2026-11-23T15:56:25Z",
+      "stars": 23900,
+      "pushedAt": "2026-11-24T17:20:02Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3396,11 +3416,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4002,
-      "pushedAt": "2026-11-17T18:41:30Z",
+      "stars": 4004,
+      "pushedAt": "2026-11-24T11:11:00Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3416,11 +3436,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 467,
-      "pushedAt": "2026-11-23T15:50:46Z",
+      "stars": 469,
+      "pushedAt": "2026-11-30T16:08:27Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3436,11 +3456,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 30839,
-      "pushedAt": "2026-11-23T15:35:01Z",
+      "stars": 30949,
+      "pushedAt": "2026-11-30T07:32:26Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3456,10 +3476,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 22158,
+      "stars": 22187,
       "pushedAt": "2026-04-15T17:10:28Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3476,11 +3496,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 279,
-      "pushedAt": "2026-11-23T14:25:31Z",
+      "pushedAt": "2026-11-28T12:38:02Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3497,11 +3517,11 @@
     ],
     "disclosure": "Maintained by the curator of this list. Evaluated by the same automated health rules as every other project.",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 74,
-      "pushedAt": "2026-11-23T14:55:33Z",
+      "pushedAt": "2026-11-29T22:14:27Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3517,11 +3537,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 628,
-      "pushedAt": "2026-11-23T14:57:32Z",
+      "stars": 629,
+      "pushedAt": "2026-11-25T07:27:19Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3537,10 +3557,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1582,
+      "stars": 1583,
       "pushedAt": "2026-08-24T07:08:39Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3557,11 +3577,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 261,
-      "pushedAt": "2026-11-19T20:39:39Z",
+      "stars": 264,
+      "pushedAt": "2026-11-24T19:30:09Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3577,11 +3597,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 952,
-      "pushedAt": "2026-11-23T15:44:03Z",
+      "stars": 950,
+      "pushedAt": "2026-11-30T13:19:47Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3597,13 +3617,13 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 315,
-      "pushedAt": "2026-11-23T04:12:30Z",
+      "pushedAt": "2026-11-30T04:50:05Z",
       "archived": false,
-      "defaultBranch": "master"
+      "defaultBranch": "main"
     }
   },
   {
@@ -3617,11 +3637,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 24212,
-      "pushedAt": "2026-11-23T15:58:44Z",
+      "stars": 24260,
+      "pushedAt": "2026-11-30T16:52:34Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3637,11 +3657,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 21351,
-      "pushedAt": "2026-11-23T15:56:25Z",
+      "stars": 21469,
+      "pushedAt": "2026-11-30T16:56:25Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3657,11 +3677,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4736,
-      "pushedAt": "2026-11-23T15:39:27Z",
+      "stars": 4758,
+      "pushedAt": "2026-11-30T16:44:48Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3677,10 +3697,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 5935,
+      "stars": 5962,
       "pushedAt": "2026-11-14T16:56:53Z",
       "archived": false,
       "defaultBranch": "master"
@@ -3697,7 +3717,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 69,
@@ -3717,10 +3737,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 389,
+      "stars": 391,
       "pushedAt": "2026-10-21T17:07:16Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3737,11 +3757,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 82316,
-      "pushedAt": "2026-11-23T07:27:13Z",
+      "stars": 82694,
+      "pushedAt": "2026-11-30T13:37:08Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3757,11 +3777,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 6383,
-      "pushedAt": "2026-11-23T15:43:01Z",
+      "stars": 6388,
+      "pushedAt": "2026-11-30T15:07:41Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3777,11 +3797,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 28794,
-      "pushedAt": "2026-11-23T10:50:46Z",
+      "stars": 28817,
+      "pushedAt": "2026-11-30T16:19:13Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3797,10 +3817,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 3,
+      "stars": 2,
       "pushedAt": "2026-10-30T11:04:39Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3817,10 +3837,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 2341,
+      "stars": 2346,
       "pushedAt": "2026-09-05T14:48:06Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3837,11 +3857,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 2905,
-      "pushedAt": "2026-11-23T12:28:00Z",
+      "stars": 2908,
+      "pushedAt": "2026-11-30T06:24:49Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3857,11 +3877,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 4922,
-      "pushedAt": "2026-11-19T15:22:09Z",
+      "pushedAt": "2026-11-26T21:42:33Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3877,10 +3897,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 1932,
+      "stars": 1933,
       "pushedAt": "2026-11-18T13:43:31Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3897,10 +3917,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 6567,
+      "stars": 6568,
       "pushedAt": "2026-11-20T18:03:51Z",
       "archived": false,
       "defaultBranch": "master"
@@ -3917,11 +3937,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 63,
-      "pushedAt": "2026-11-20T18:16:25Z",
+      "pushedAt": "2026-11-30T11:06:06Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3937,10 +3957,10 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 588,
+      "stars": 589,
       "pushedAt": "2026-11-19T10:23:16Z",
       "archived": false,
       "defaultBranch": "main"
@@ -3957,11 +3977,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 21,
-      "pushedAt": "2026-07-18T17:17:41Z",
+      "pushedAt": "2026-11-28T12:52:00Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -3977,11 +3997,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 7392,
-      "pushedAt": "2026-11-22T15:54:49Z",
+      "stars": 7407,
+      "pushedAt": "2026-11-30T04:59:22Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -3997,11 +4017,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 199,
-      "pushedAt": "2026-11-16T09:08:22Z",
+      "stars": 200,
+      "pushedAt": "2026-11-24T05:24:22Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4017,13 +4037,13 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 627,
-      "pushedAt": "2026-11-14T13:59:28Z",
+      "pushedAt": "2026-11-30T14:29:37Z",
       "archived": false,
-      "defaultBranch": "8.2"
+      "defaultBranch": "8.3"
     }
   },
   {
@@ -4037,11 +4057,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 170,
-      "pushedAt": "2026-11-19T05:55:57Z",
+      "pushedAt": "2026-11-26T00:50:51Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4057,11 +4077,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 24570,
-      "pushedAt": "2026-11-23T15:52:48Z",
+      "stars": 24786,
+      "pushedAt": "2026-11-30T16:56:24Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4077,7 +4097,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 41,
@@ -4097,11 +4117,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 827,
-      "pushedAt": "2026-11-11T16:40:17Z",
+      "stars": 828,
+      "pushedAt": "2026-11-23T18:38:16Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4117,11 +4137,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 123575,
-      "pushedAt": "2026-11-17T03:59:28Z",
+      "stars": 124203,
+      "pushedAt": "2026-11-25T07:27:54Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4137,10 +4157,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 124,
+      "stars": 125,
       "pushedAt": "2026-04-22T20:56:21Z",
       "archived": false,
       "defaultBranch": "main"
@@ -4157,7 +4177,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 1414,
@@ -4177,10 +4197,10 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 2874,
+      "stars": 2871,
       "pushedAt": "2026-10-29T04:20:15Z",
       "archived": false,
       "defaultBranch": "main"
@@ -4197,11 +4217,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 844,
-      "pushedAt": "2026-11-16T07:14:13Z",
+      "stars": 845,
+      "pushedAt": "2026-11-30T14:10:51Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4217,11 +4237,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 18695,
-      "pushedAt": "2026-11-23T15:47:33Z",
+      "stars": 18777,
+      "pushedAt": "2026-11-30T16:30:12Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4237,7 +4257,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 5941,
@@ -4257,11 +4277,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "stars": 119,
-      "pushedAt": "2026-11-23T01:03:08Z",
+      "pushedAt": "2026-11-24T08:47:46Z",
       "archived": false,
       "defaultBranch": "master"
     }
@@ -4277,11 +4297,11 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
-      "stars": 4366,
-      "pushedAt": "2026-11-23T15:59:30Z",
+      "stars": 4368,
+      "pushedAt": "2026-11-30T16:54:11Z",
       "archived": false,
       "defaultBranch": "main"
     }
@@ -4298,7 +4318,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4316,7 +4336,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4334,7 +4354,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4352,7 +4372,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4370,7 +4390,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4388,7 +4408,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4406,7 +4426,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4424,7 +4444,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4442,7 +4462,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4460,7 +4480,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4478,7 +4498,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4496,7 +4516,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4514,7 +4534,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4532,7 +4552,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4550,7 +4570,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4568,7 +4588,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4586,7 +4606,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4604,7 +4624,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4622,7 +4642,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4640,7 +4660,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4658,7 +4678,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4676,7 +4696,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4694,7 +4714,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4712,7 +4732,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4730,7 +4750,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4748,7 +4768,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4766,7 +4786,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4784,7 +4804,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4802,7 +4822,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4820,7 +4840,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4838,7 +4858,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4856,7 +4876,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4874,7 +4894,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4892,7 +4912,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4910,7 +4930,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4928,7 +4948,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4946,7 +4966,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4964,7 +4984,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -4982,7 +5002,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5000,7 +5020,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5018,7 +5038,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5036,7 +5056,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5054,7 +5074,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5072,7 +5092,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5090,7 +5110,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5108,7 +5128,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5126,7 +5146,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5144,7 +5164,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5162,7 +5182,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5180,7 +5200,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5198,7 +5218,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5216,7 +5236,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5234,7 +5254,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5252,7 +5272,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5270,7 +5290,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5288,7 +5308,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5306,7 +5326,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5324,7 +5344,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5342,7 +5362,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5360,7 +5380,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5378,7 +5398,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5396,7 +5416,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5414,7 +5434,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5432,7 +5452,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5450,7 +5470,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5468,7 +5488,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5486,7 +5506,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5504,7 +5524,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5522,7 +5542,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5540,7 +5560,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5558,7 +5578,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5576,7 +5596,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5594,7 +5614,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5612,7 +5632,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5630,7 +5650,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5648,7 +5668,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5666,7 +5686,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5684,7 +5704,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5702,7 +5722,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5720,7 +5740,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5738,7 +5758,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5756,7 +5776,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5774,7 +5794,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5792,7 +5812,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5810,7 +5830,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5828,7 +5848,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5846,7 +5866,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5864,7 +5884,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5882,7 +5902,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5900,7 +5920,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5918,7 +5938,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5936,7 +5956,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5954,7 +5974,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5972,7 +5992,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -5990,7 +6010,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6008,7 +6028,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6026,7 +6046,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6044,7 +6064,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6062,7 +6082,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6080,7 +6100,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6098,7 +6118,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6116,7 +6136,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6134,7 +6154,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6152,7 +6172,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6170,7 +6190,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6188,7 +6208,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6206,7 +6226,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6224,7 +6244,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6242,7 +6262,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6260,7 +6280,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6278,7 +6298,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6296,7 +6316,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6314,7 +6334,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6332,7 +6352,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6350,7 +6370,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6368,7 +6388,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6386,7 +6406,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6404,7 +6424,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6422,7 +6442,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6440,7 +6460,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6458,7 +6478,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6476,7 +6496,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6494,7 +6514,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6512,7 +6532,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6530,7 +6550,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6548,7 +6568,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6566,7 +6586,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6584,7 +6604,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6602,7 +6622,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6620,7 +6640,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6638,7 +6658,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6656,7 +6676,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6674,7 +6694,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6692,7 +6712,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6710,7 +6730,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
@@ -6728,7 +6748,7 @@
     ],
     "upstreamVerification": "CI-verified",
     "health": {
-      "checkedAt": "2026-11-23T15:59:43.652Z",
+      "checkedAt": "2026-11-30T16:56:30.661Z",
       "status": "working",
       "reasons": [],
       "httpStatus": 200
