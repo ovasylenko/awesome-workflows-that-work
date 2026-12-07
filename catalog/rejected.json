@@ -10,7 +10,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -28,7 +28,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -50,7 +50,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -68,7 +68,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -86,12 +86,12 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository archived"
       ],
-      "stars": 61963,
+      "stars": 61971,
       "pushedAt": "2026-11-12T10:19:36Z",
       "archived": true,
       "defaultBranch": "main"
@@ -108,7 +108,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -130,12 +130,12 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 4509,
+      "stars": 4510,
       "pushedAt": "2024-07-03T06:07:59Z",
       "archived": false,
       "defaultBranch": "master"
@@ -152,7 +152,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -174,12 +174,12 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 2413,
+      "stars": 2412,
       "pushedAt": "2023-03-07T03:41:43Z",
       "archived": false,
       "defaultBranch": "main"
@@ -196,13 +196,13 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository archived",
         "no repository push in the last 365 days"
       ],
-      "stars": 4256,
+      "stars": 4255,
       "pushedAt": "2025-11-04T07:40:27Z",
       "archived": true,
       "defaultBranch": "master"
@@ -219,7 +219,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -242,7 +242,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -260,7 +260,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -282,7 +282,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -304,7 +304,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -323,7 +323,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -341,7 +341,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -363,12 +363,12 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 5256,
+      "stars": 5258,
       "pushedAt": "2024-05-29T20:13:50Z",
       "archived": false,
       "defaultBranch": "master"
@@ -385,7 +385,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -407,7 +407,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -429,12 +429,12 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 108,
+      "stars": 107,
       "pushedAt": "2023-05-29T10:58:22Z",
       "archived": false,
       "defaultBranch": "main"
@@ -451,7 +451,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -473,13 +473,13 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository archived",
         "no repository push in the last 365 days"
       ],
-      "stars": 54930,
+      "stars": 54919,
       "pushedAt": "2025-05-14T10:15:10Z",
       "archived": true,
       "defaultBranch": "main"
@@ -496,7 +496,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -514,12 +514,12 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 161,
+      "stars": 162,
       "pushedAt": "2024-12-27T00:50:24Z",
       "archived": false,
       "defaultBranch": "master"
@@ -536,12 +536,12 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 2307,
+      "stars": 2306,
       "pushedAt": "2024-12-11T19:59:51Z",
       "archived": false,
       "defaultBranch": "main"
@@ -558,12 +558,12 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 6948,
+      "stars": 6949,
       "pushedAt": "2025-07-04T10:06:45Z",
       "archived": false,
       "defaultBranch": "main"
@@ -581,7 +581,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -600,7 +600,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -618,7 +618,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository archived",
@@ -641,7 +641,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -663,7 +663,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -685,7 +685,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -707,7 +707,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository archived",
@@ -730,7 +730,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository archived",
@@ -753,7 +753,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -775,7 +775,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -794,7 +794,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -812,7 +812,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -834,12 +834,12 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
       ],
-      "stars": 1112,
+      "stars": 1113,
       "pushedAt": "2024-08-14T01:44:15Z",
       "archived": false,
       "defaultBranch": "master"
@@ -856,15 +856,11 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
-        "no repository push in the last 365 days"
-      ],
-      "stars": 36,
-      "pushedAt": "2024-06-21T15:31:15Z",
-      "archived": false,
-      "defaultBranch": "main"
+        "repository check failed: GitHub 404"
+      ]
     }
   },
   {
@@ -878,7 +874,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -896,7 +892,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -918,7 +914,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -936,7 +932,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -958,7 +954,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -980,7 +976,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -998,7 +994,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -1020,7 +1016,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -1039,7 +1035,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1058,7 +1054,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1077,7 +1073,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1096,7 +1092,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1115,7 +1111,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1134,7 +1130,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1153,7 +1149,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1172,7 +1168,7 @@
     ],
     "upstreamVerification": "cataloged",
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
@@ -1190,7 +1186,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -1212,7 +1208,7 @@
       "agent-orchestration"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no repository push in the last 365 days"
@@ -1234,7 +1230,7 @@
       "workflow-automation"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "no verifiable repository or upstream CI signal"
@@ -1252,7 +1248,7 @@
       "workflow-engines"
     ],
     "health": {
-      "checkedAt": "2026-11-30T16:56:30.661Z",
+      "checkedAt": "2026-12-07T17:00:47.369Z",
       "status": "rejected",
       "reasons": [
         "repository check failed: GitHub 404"
