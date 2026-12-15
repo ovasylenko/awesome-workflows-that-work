@@ -3,12 +3,12 @@
 > Workflow engines, automation projects, agent patterns, and reproducible AI workflows that pass current health checks.
 
 [![Catalog health](https://github.com/ovasylenko/awesome-workflows-that-work/actions/workflows/refresh.yml/badge.svg)](https://github.com/ovasylenko/awesome-workflows-that-work/actions/workflows/refresh.yml)
-[![Entries](https://img.shields.io/badge/working-348-brightgreen)](catalog/workflows.json)
+[![Entries](https://img.shields.io/badge/working-349-brightgreen)](catalog/workflows.json)
 [![CC0](https://img.shields.io/badge/license-CC0--1.0-blue)](LICENSE)
 
 Most awesome lists only test whether a link existed when it was added. This catalog is regenerated from structured data and keeps a public rejection ledger for archived, disabled, unreachable, or stale projects.
 
-Last verified: **2026-12-14** · 126 projects · 86 patterns · 136 recipes
+Last verified: **2026-12-14** · 127 projects · 86 patterns · 136 recipes
 
 ## What “working” means
 
@@ -107,6 +107,7 @@ Last verified: **2026-12-14** · 126 projects · 86 patterns · 136 recipes
 - [OpenAI Swarm](https://github.com/openai/swarm) — Educational lightweight multi-agent orchestration framework · [source](https://github.com/openai/swarm) · ★ 22,315 · active 2026-04-15
 - [openai-agents-go](https://github.com/nlpodyssey/openai-agents-go) — Lightweight powerful framework for multi-agent workflows in Go · [source](https://github.com/nlpodyssey/openai-agents-go) · ★ 280 · active 2026-11-28
 - [Orch8](https://orch8.io/) — Self-hosted durable workflow engine written in Rust, with persistent execution, retries, checkpoints, rate limits, human approvals, crash recovery, and MCP support. · [source](https://github.com/orch8-io/engine) · ★ 74 · active 2026-12-13 · **curator disclosure**
+- [Orkas](https://orkas.ai/ai-workflow-automation/?source=gh_workflowsthatwork) — Open-source desktop agent workspace with saved projects and scheduled workflows. An automation can start a task with a local agent while the computer is awake and Orkas is running. · [source](https://github.com/Orkas-AI/Orkas) · ★ 7,308 · active 2026-12-15 · **curator disclosure**
 - [Parsl](https://parsl-project.org/) — Python framework for workflow orchestration and parallelization based on a dynamic graph of tasks and their data dependencies. · [source](https://github.com/Parsl/parsl) · ★ 629 · active 2026-12-14
 - [Patchwork](https://github.com/patched-codes/patchwork) — Agentic AI framework for enterprise workflow automation · [source](https://github.com/patched-codes/patchwork) · ★ 1,584 · active 2026-08-24
 - [Pegasus](https://pegasus.isi.edu/) — Automate, recover, and debug scientific computations. · [source](https://github.com/pegasus-isi/pegasus) · ★ 265 · active 2026-12-14

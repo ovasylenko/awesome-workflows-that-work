@@ -8,5 +8,15 @@
     "kind": "project",
     "sources": ["maintainer"],
     "disclosure": "Maintained by the curator of this list. Evaluated by the same automated health rules as every other project."
+  },
+  {
+    "id": "orkas-ai-orkas",
+    "name": "Orkas",
+    "url": "https://orkas.ai/ai-workflow-automation/?source=gh_workflowsthatwork",
+    "repository": "Orkas-AI/Orkas",
+    "description": "Open-source desktop agent workspace with saved projects and scheduled workflows. An automation can start a task with a local agent while the computer is awake and Orkas is running.",
+    "kind": "project",
+    "sources": ["vendor-submission"],
+    "disclosure": "Submitted on behalf of the Orkas project. Source setup and scheduled workflows are documented in the public repository."
   }
 ]
